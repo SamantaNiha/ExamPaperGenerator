@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Staff Portal - UCSI</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+/* UCSI Logo */
+  .logo {
+    width: 700px;
+    display: block;
+    margin: 0 auto;
+  }
+
+  .header {
+    text-align: center;
+    margin-bottom: 10px;
+  }
+
+  .header h3 {
+    color: #ffffff;
+    margin-top: 10px;
+  }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <img src="ucsi_white.png" alt="UCSI Logo" class="logo">
+    <h3>UCSI University Staff Portal</h3>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+  </div>
+
+  <!-- Navigation Bar -->
+  <nav class="nav-bar">
+    <a href="index.php">Exam Generator</a>
+    <a href="add_question.php">Add Question Set</a>
+    <a href="#">Add Attendance</a>
+    <a href="#">Timetable</a>
+  </nav>
+
+  <!-- Welcome Message -->
+  <div class="welcome-section">
+    <h1>Welcome to UCSI Staff Portal</h1>
+  </div>
+
+  <div class="footer">
+    <p>&copy; 2025 UCSI PaperLab</p>
+  </div>
+
+  <script>
+    function logout() {
+      if (confirm('Are you sure you want to logout?')) {
+        window.location.href = 'logout.php';
+      }
+    }
+  </script>
+</body>
+</html>

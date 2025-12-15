@@ -1,0 +1,185 @@
+/* General page background */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #800000, #cc0000);
+  display: flex;
+  flex-direction: column;   /* allow footer to stay below content */
+  min-height: 100vh;
+}
+
+/* Navigation Bar */
+.nav-bar {
+  display: flex;
+  justify-content: center;
+  background: #fff;
+  padding: 15px 0;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+  margin-bottom: 30px;
+}
+/* Back Button */
+    .back-btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 18px;
+      background: black;
+      color: #fff;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+    .back-btn:hover {
+      background: #333;
+}
+.nav-bar a {
+  text-decoration: none;
+  color: #800000;
+  font-weight: bold;
+  font-size: 16px;
+  margin: 0 30px;
+  transition: color 0.3s, transform 0.2s;
+}
+
+.nav-bar a:hover {
+  color: #cc0000;
+  transform: translateY(-2px);
+}
+
+/* Welcome Section */
+.welcome-section {
+  text-align: center;
+  margin-top: 100px;
+  margin-bottom: 100px;
+}
+
+.welcome-section h1 {
+  font-size: 48px;
+  font-weight: 800;
+  color: #fff;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.4);
+}
+
+/* Navigation Bar */
+.navbar {
+  background: #660000;
+  padding: 12px 0;
+  text-align: center;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.2);
+}
+
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.navbar ul li a:hover {
+  color: #ffcccc;
+}
+
+/* Container for login and exam form / staff dashboard */
+.login-container, .container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+  width: 500px;
+  text-align: center;
+  margin: auto;   /* centers it vertically when flex used */
+}
+/* Logout button */
+  .logout-btn {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    background-color: #fff;
+    color: #000000;
+    border: none;
+    padding: 12px 17px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+
+.container h1 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.container p {
+  margin-bottom: 20px;
+  color: #555;
+  font-size: 15px;
+}
+
+/* UCSI Logo */
+.logo img {
+  width: 170px;
+}
+
+/* Form group */
+.form-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #333;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+}
+
+input:focus, select:focus {
+  border-color: #800000;
+  box-shadow: 0 0 5px rgba(128,0,0,0.5);
+}
+
+/* Regular Button */
+.btn {
+  background: #800000;
+  color: #fff;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+  width: 100%;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #cc0000;
+}
+
+
+/* Footer */
+.footer {
+  text-align: center;
+  color: #fff;
+  padding: 15px 0;
+  background: #800000;
+  margin-top: auto;   /* pushes footer to bottom */
+}
